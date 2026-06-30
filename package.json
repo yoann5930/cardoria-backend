@@ -1,0 +1,15 @@
+{
+  "name": "cardoria-v4-backend",
+  "version": "4.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "nodemailer": "latest",
+    "openai": "latest"
+  }
+}
